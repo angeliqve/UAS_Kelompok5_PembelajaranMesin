@@ -1,0 +1,9 @@
+Model,Metrik,Semua data uji,Tanpa tumpang tindih,Selisih
+Random Forest,Accuracy,0.858333,0.854701,-0.003632
+Random Forest,Recall,0.566667,0.535714,-0.030952
+Random Forest,F1-score,0.666667,0.638298,-0.028369
+Random Forest,ROC-AUC,0.918333,0.911517,-0.006816
+SVM,Accuracy,0.833333,0.82906,-0.004274
+SVM,Recall,0.4,0.357143,-0.042857
+SVM,F1-score,0.545455,0.5,-0.045455
+SVM,ROC-AUC,0.851111,0.840289,-0.010822

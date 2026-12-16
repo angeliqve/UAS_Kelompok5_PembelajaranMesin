@@ -1,0 +1,24 @@
+RINGKASAN PERBANDINGAN RANDOM FOREST DAN SVM
+Data latih: 477 molekul, data uji: 120 molekul, fitur: 196
+
+Random Forest
+  Accuracy  : 0.858
+  Precision : 0.810
+  Recall    : 0.567
+  F1-score  : 0.667 (95% CI 0.500 - 0.815)
+  ROC-AUC   : 0.918 (95% CI 0.864 - 0.963)
+  PR-AUC    : 0.782
+
+SVM
+  Accuracy  : 0.833
+  Precision : 0.857
+  Recall    : 0.400
+  F1-score  : 0.545 (95% CI 0.359 - 0.708)
+  ROC-AUC   : 0.851 (95% CI 0.764 - 0.926)
+  PR-AUC    : 0.663
+
+Selisih F1 CV (RF - SVM)    : -0.006
+Selisih ROC-AUC CV (RF-SVM) : +0.021
+Uji t F1                 : p = 0.7238
+Uji Wilcoxon F1          : p = 0.9464
+McNemar                  : b = 7, c = 4, p = 0.5488

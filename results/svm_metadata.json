@@ -1,0 +1,25 @@
+{
+  "model": "Support Vector Machine",
+  "best_params": {
+    "C": 10,
+    "class_weight": "balanced",
+    "gamma": 0.01
+  },
+  "kernel": "rbf",
+  "cv_f1_mean": 0.6188039867109635,
+  "cv_f1_std": 0.07825972680916932,
+  "test_metrics": {
+    "Accuracy": 0.8333333333333334,
+    "Precision": 0.8571428571428571,
+    "Recall": 0.4,
+    "F1-score": 0.5454545454545454,
+    "ROC-AUC": 0.8511111111111112,
+    "PR-AUC": 0.6628583592123928
+  },
+  "n_support": 375,
+  "n_train": 477,
+  "n_test": 120,
+  "n_features": 196,
+  "fit_seconds": 6.67,
+  "random_state": 42
+}

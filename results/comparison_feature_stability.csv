@@ -1,0 +1,41 @@
+Skema,Model,Fold,Fitur,Peringkat,Delta_F1
+Random Stratified 5-Fold,Random Forest,1,fr_aniline,17,0.02705314009661839
+Random Stratified 5-Fold,Random Forest,1,SlogP_VSA10,20,0.022325007708911528
+Random Stratified 5-Fold,Random Forest,2,fr_aniline,57,0.006718564454413545
+Random Stratified 5-Fold,Random Forest,2,SlogP_VSA10,11,0.02429080353608659
+Random Stratified 5-Fold,Random Forest,3,fr_aniline,147,-0.005960784313725487
+Random Stratified 5-Fold,Random Forest,3,SlogP_VSA10,196,-0.026004001600640248
+Random Stratified 5-Fold,Random Forest,4,fr_aniline,51,0.01671077719912346
+Random Stratified 5-Fold,Random Forest,4,SlogP_VSA10,39,0.02186474589835934
+Random Stratified 5-Fold,Random Forest,5,fr_aniline,25,0.005550416281221082
+Random Stratified 5-Fold,Random Forest,5,SlogP_VSA10,32,0.002775208140610541
+Random Stratified 5-Fold,SVM,1,fr_aniline,1,0.03710557595056071
+Random Stratified 5-Fold,SVM,1,SlogP_VSA10,182,-0.012503854455750885
+Random Stratified 5-Fold,SVM,2,fr_aniline,1,0.05509522958119415
+Random Stratified 5-Fold,SVM,2,SlogP_VSA10,155,-0.0010756302521008677
+Random Stratified 5-Fold,SVM,3,fr_aniline,184,-0.020772133526850523
+Random Stratified 5-Fold,SVM,3,SlogP_VSA10,163,-0.01025641025641022
+Random Stratified 5-Fold,SVM,4,fr_aniline,19,0.007956970887048609
+Random Stratified 5-Fold,SVM,4,SlogP_VSA10,48,0.002322206095791013
+Random Stratified 5-Fold,SVM,5,fr_aniline,1,0.06635909748514787
+Random Stratified 5-Fold,SVM,5,SlogP_VSA10,44,0.0006274509803921191
+Scaffold Group 5-Fold,Random Forest,1,fr_aniline,35,0.017877551020408177
+Scaffold Group 5-Fold,Random Forest,1,SlogP_VSA10,15,0.03692198581560287
+Scaffold Group 5-Fold,Random Forest,2,fr_aniline,33,0.024163265306122516
+Scaffold Group 5-Fold,Random Forest,2,SlogP_VSA10,84,0.005387755102040837
+Scaffold Group 5-Fold,Random Forest,3,fr_aniline,3,0.013391865243044965
+Scaffold Group 5-Fold,Random Forest,3,SlogP_VSA10,14,0.00013650461926326685
+Scaffold Group 5-Fold,Random Forest,4,fr_aniline,194,-0.021551020408163347
+Scaffold Group 5-Fold,Random Forest,4,SlogP_VSA10,17,0.02274207555362564
+Scaffold Group 5-Fold,Random Forest,5,fr_aniline,3,0.053845431054733384
+Scaffold Group 5-Fold,Random Forest,5,SlogP_VSA10,6,0.04031007751937984
+Scaffold Group 5-Fold,SVM,1,fr_aniline,7,0.01182516484854811
+Scaffold Group 5-Fold,SVM,1,SlogP_VSA10,189,-0.022333188594586773
+Scaffold Group 5-Fold,SVM,2,fr_aniline,2,0.03389419163891969
+Scaffold Group 5-Fold,SVM,2,SlogP_VSA10,172,-0.0051282051282051325
+Scaffold Group 5-Fold,SVM,3,fr_aniline,19,0.022176870748299327
+Scaffold Group 5-Fold,SVM,3,SlogP_VSA10,150,-0.00010204081632652074
+Scaffold Group 5-Fold,SVM,4,fr_aniline,21,0.02678870107177229
+Scaffold Group 5-Fold,SVM,4,SlogP_VSA10,46,0.02141414141414142
+Scaffold Group 5-Fold,SVM,5,fr_aniline,15,0.009415768576290428
+Scaffold Group 5-Fold,SVM,5,SlogP_VSA10,177,-0.0025470653377630105

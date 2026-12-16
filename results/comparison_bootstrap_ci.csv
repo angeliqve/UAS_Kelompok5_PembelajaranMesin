@@ -1,0 +1,7 @@
+Model,Metrik,Estimasi,CI 95% bawah,CI 95% atas
+Random Forest,Accuracy,0.858333,0.8,0.916667
+Random Forest,F1-score,0.666667,0.5,0.814815
+Random Forest,ROC-AUC,0.918333,0.863519,0.962602
+SVM,Accuracy,0.833333,0.783333,0.883333
+SVM,F1-score,0.545455,0.358974,0.708333
+SVM,ROC-AUC,0.851111,0.764065,0.926296
